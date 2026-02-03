@@ -1,0 +1,19 @@
+# Datasets
+train1/
+test1/
+val1/
+*.csv
+*.zip
+Fruit Classification Dataset/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Models
+*.keras
+*.h5
